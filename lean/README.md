@@ -19,4 +19,4 @@ The policy trusts the pinned Lean kernel, bundled library, locked dependencies, 
 
 The build treats warnings as errors. The audit checks Lean's reported axiom dependencies of every declaration in each project module, including dependencies from imported definitions and proofs. It can detect a `sorryAx` dependency even when a warning is suppressed. Unused assumptions in dependencies are outside the audit. Human review checks the formal statement and hypotheses against the informal intent and inspects changes to the verification code and dependencies.
 
-If you use another prover, replace this directory and the Lean workflow, and update the starter references in the repository documentation.
+If you use another prover, replace this directory and the Lean workflow, and update the starter references in the repository documentation. If you redistribute retained or adapted starter files, follow the [template licence guidance](../README.md#licence).
